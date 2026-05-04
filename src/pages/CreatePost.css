@@ -1,0 +1,50 @@
+.form-container{
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 20px;
+}
+.form-container input {
+    margin-top: 10px;
+    width: 100%;
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #000;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.form-container textarea {
+    border-radius: 8px;
+    width: 100%;
+    height: 250px;
+    border: 1px solid #000;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.form-container input[type=submit] {
+    width: 30%;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: rgb(0, 6, 122);
+    color:white;
+    cursor: pointer;
+    transition: border-color 0.25s;
+    margin-top: 10px;
+    box-sizing: border-box;
+  }
+
+  .form-container input[type=submit]:hover {
+    border-color: #646cff;
+}
+
+.form-container p {
+    color: black;
+    padding: 0;
+    margin: 0;
+}

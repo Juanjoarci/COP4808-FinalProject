@@ -1,0 +1,48 @@
+.ReadPosts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.containerRead {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin: 0px 10%;
+}
+
+.orderby {
+    display: flex;
+    flex-direction: row;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 1em;
+    color: #1a1a1a;
+    font-size: 0.7em;
+}
+
+.orderby button {
+    padding: 3px;
+}
+.orderby button:nth-child(1) {
+    background-color: #002793; /* change to desired color for first button */
+}
+
+.orderby button:nth-child(2) {
+    background-color: #0095ff; /* change to desired color for second button */
+}
+
+.center-content {
+    background-color: rgba(203, 201, 201, 0.31);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
